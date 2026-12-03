@@ -1,0 +1,6 @@
+{
+  "name": "Sweety",
+  "description": "Ramanathapuram dairy, handcrafted mithai, and imported snacks delivery app with three switchable themes and Firebase Firestore backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
